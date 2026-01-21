@@ -1,0 +1,5 @@
+{
+  "projects": {
+    "default": "estacion-meteo-esp32"
+  }
+}
